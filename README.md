@@ -32,22 +32,13 @@ library(ShelterStats)
 
 >adoption_summary(animals_clean)
 
-Example output:
-
-
-
 
 Users can also compare outcomes by animal type:
 >adoption_by_type(animals_clean)
 
 
-
-
 To create a visualization:
 >plot_adoptions(animals_clean)
-
-
-
 
 The resulting chart displays the number of animals in each outcome category.
 
@@ -59,7 +50,6 @@ For example:
 >my_summary <- new_adoption_summary(animals_clean)
 
 >print(my_summary)
-
 
 
 Installation
