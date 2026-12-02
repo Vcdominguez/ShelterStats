@@ -1,0 +1,15 @@
+Package: ShelterStats
+Title: Animal Shelter Data Analysis and Visualization
+Version: 0.0.0.9000
+Authors@R: 
+    person("Valerie", "Dominguez", , "vcdominguez@usf.edu", role = c("aut", "cre"))
+Description: Provides tools for analyzing and visualizing animal shelter data. The package helps users explore relationships between animal characteristics such as age, type, and sex, and adoption outcomes. It also supports data summaries.
+Depends:  R (>= 4.0.0)
+License: CC0
+Imports: ggplot2
+LazyData: true
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Remotes:
+    Vcdominguez/r-programming-assignments
