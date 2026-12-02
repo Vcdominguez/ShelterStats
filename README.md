@@ -1,4 +1,5 @@
 Introduction
+
 ShelterStats is an R package for analyzing and visualizing animal shelter data. It focuses on exploring animal adoption outcomes and identifying patterns by characteristics such as animal type and adoption outcome.
 
 I developed this package inspired by data from the Austin Animal Center, covering animal outcomes from May 2020 to May 2025. The goal was to create simple functions that make it easier to summarize, compare, and visualize animal shelter data.
