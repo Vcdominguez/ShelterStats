@@ -67,3 +67,5 @@ devtools::install_github("Vcdominguez/ShelterStats")
 Then load the package:
 
 library(ShelterStats)
+
+Blog: https://vdominguezf26.blogspot.com/2026/12/final-project.html
