@@ -58,13 +58,13 @@ For example:
 
 Installation
 
-GitHub users can install it using:
+install.packages("remotes", repos = "https://cloud.r-project.org")
 
-install.packages("devtools")
+library(remotes)
 
-devtools::install_github("Vcdominguez/ShelterStats")
+remotes::install_github("Vcdominguez/ShelterStats", ref = "master")
 
-Then load the package:
+Then load the package
 
 library(ShelterStats)
 
