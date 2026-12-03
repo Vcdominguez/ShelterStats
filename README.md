@@ -58,13 +58,12 @@ For example:
 
 Installation
 
-install.packages("remotes", repos = "https://cloud.r-project.org")
+install.packages("devtools")
+library(devtools)
 
-library(remotes)
+devtools::install_github("Vcdominguez/ShelterStats", ref = "master")
 
-remotes::install_github("Vcdominguez/ShelterStats", ref = "master")
-
-Then load the package
+then load the package
 
 library(ShelterStats)
 
